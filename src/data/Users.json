@@ -1,8 +1,8 @@
 [
   {
     "id": 1,
-    "name": "rita",
-    "password": "12345"
+    "name": "admin",
+    "password": "admin"
   },
   {
     "id": 2,
