@@ -171,8 +171,6 @@ Username: admin
 Password: admin
 ```
 
-(Adjust based on your JSON data.)
-
 ---
 
 ## 🧪 Available Scripts
